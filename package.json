@@ -1,0 +1,15 @@
+{
+  "name": "lcbe11pt",
+  "version": "1.0.0",
+  "description": "progetto di LC di BE",
+  "license": "ISC",
+  "author": "noemi massucco",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
